@@ -1,0 +1,15 @@
+name: airquality
+channels:
+  - conda-forge
+dependencies:
+  - scikit-learn
+  - python=3.14
+  - scipy
+  - seaborn
+  - pandas
+  - numpy
+  - ipykernel
+  - matplotlib
+  - joblib
+  - jupyterlab
+prefix: /Users/tanish/miniforge3/envs/airquality
