@@ -1,0 +1,35 @@
+{
+    "full": [
+        "City",
+        "month_sin",
+        "month_cos",
+        "PM2.5",
+        "PM2.5_lag1",
+        "NO2",
+        "NO2_lag1",
+        "SO2",
+        "SO2_lag1",
+        "CO",
+        "CO_lag1",
+        "O3",
+        "O3_lag1"
+    ],
+    "reduced": [
+        "City",
+        "month_sin",
+        "month_cos",
+        "PM2.5",
+        "PM2.5_lag1",
+        "NO2",
+        "NO2_lag1",
+        "CO",
+        "CO_lag1"
+    ],
+    "minimal": [
+        "City",
+        "month_sin",
+        "month_cos",
+        "PM2.5",
+        "PM2.5_lag1"
+    ]
+}
