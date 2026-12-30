@@ -1,0 +1,21 @@
+Year,Model,Configuration,Mean Bias
+2019,Persistence Baseline,baseline,0.6806629834254143
+2019,Linear Regression,full,4.485450181420959
+2019,Linear Regression,reduced,5.697184191957184
+2019,Linear Regression,minimal,8.67522962831931
+2019,Random Forest,full,3.3825414364640887
+2019,Random Forest,reduced,3.6826408839779012
+2019,Random Forest,minimal,7.882477256976454
+2019,Histogram Gradient Boosting,full,2.824581018981565
+2019,Histogram Gradient Boosting,reduced,2.775362490429218
+2019,Histogram Gradient Boosting,minimal,7.12314334938082
+2020,Persistence Baseline,baseline,0.7175824175824176
+2020,Linear Regression,full,20.218778681467818
+2020,Linear Regression,reduced,22.037218540004723
+2020,Linear Regression,minimal,28.11147107837926
+2020,Random Forest,full,13.886428571428569
+2020,Random Forest,reduced,13.447093406593407
+2020,Random Forest,minimal,20.59686277726876
+2020,Histogram Gradient Boosting,full,13.335988553561808
+2020,Histogram Gradient Boosting,reduced,13.18469159554415
+2020,Histogram Gradient Boosting,minimal,18.57655862795404
