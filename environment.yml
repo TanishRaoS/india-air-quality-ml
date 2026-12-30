@@ -12,4 +12,3 @@ dependencies:
   - matplotlib
   - joblib
   - jupyterlab
-prefix: /Users/tanish/miniforge3/envs/airquality

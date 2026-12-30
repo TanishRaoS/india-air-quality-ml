@@ -336,4 +336,4 @@ https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india
 
 This is a personal exploratory machine learning project and has not undergone peer review.
 
-ChatGPT was used for programming guidance, code generation, experimental design assistance, interpretation, and documentation support. The project author executed the notebooks locally, reviewed the results, and maintained the repository.
+ChatGPT was used for coding guidance and documentation support.
